@@ -1,0 +1,7 @@
+Componentes del servidor
+
+- Express: framework de Node.js para crear servidores y rutas HTTP.
+- app: instancia principal de Express utilizada para definir rutas.
+- Ruta /: devuelve un mensaje de bienvenida indicando que el servidor está activo.
+- Ruta /estado: devuelve un JSON con el estado del servicio y su descripción.
+- app.listen(3000): levanta el servidor en el puerto 3000 para recibir peticiones.

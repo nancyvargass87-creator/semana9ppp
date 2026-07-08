@@ -1,0 +1,3 @@
+Reflexión de la semana 9
+
+En esta actividad aprendí a crear un servidor básico con Node.js y Express, definir rutas y responder a peticiones desde el navegador. También comprendí la importancia de probar el servidor en el puerto correcto y de verificar que las rutas funcionen como se espera.

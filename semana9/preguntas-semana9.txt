@@ -1,0 +1,7 @@
+Preguntas de la semana 9
+
+1. ¿Qué es Express y para qué se utiliza?
+2. ¿Cuál es la función de app.get() en un servidor Node.js?
+3. ¿Qué diferencia existe entre responder texto y responder JSON?
+4. ¿Por qué se utiliza el puerto 3000 para este servidor?
+5. ¿Cómo se puede probar una API localmente en el navegador?
